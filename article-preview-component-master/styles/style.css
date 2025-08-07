@@ -1,0 +1,154 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    --very-dark-grayish-blue: hsl(217, 19%, 35%);
+    --desaturated-dark-blue: hsl(214, 17%, 51%);
+    --grayish-blue: hsl(212, 23%, 69%);
+    --light-grayish-blue: hsl(210, 46%, 95%);
+
+}
+body{
+background-color:  var(   --light-grayish-blue );
+display: flex;
+justify-content: center;
+align-content: center;
+font-family: "Manrope", sans-serif;
+
+}
+.main-container{
+    display: flex;
+    flex-direction: row;
+    width:80vw;
+    border-radius: 15px;
+    overflow: hidden;
+    background-color: rgb(246, 246, 246);
+    margin:10px auto;
+    position: absolute;
+    left:50%;
+    top:50%;
+    transform: translate(-50%, -50%);
+ 
+}
+.firstImg{
+    background: url(../images/drawers.jpg);
+    background-position: center;
+    background-size: cover;
+    width:50%;
+    
+}
+.right-div{
+  width: 75%;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+
+}
+p{
+    font-size:smaller;
+    color: var( --desaturated-dark-blue);
+    /* opacity:0.7; */
+}
+
+h2{
+    color: var(--very-dark-grayish-blue) ;
+}
+.bottom-div {
+  display: flex;
+  flex-direction: row;
+  justify-content:space-between;
+ 
+}
+
+.avatar{
+    display: flex;
+    flex-direction: row;
+    
+    width: 210px;
+    height: 15vh;
+    justify-content: space-between;
+    padding: 5px;
+
+}
+
+
+.secimg{
+    border-radius: 120%;
+    height: 40px;
+    width: 40px;
+}
+.name{
+    display: flex;
+    flex-direction: column;
+}
+
+span{
+      color: var( --very-dark-grayish-blue) ;
+     
+}
+h5{
+    opacity: 0.3;
+}
+
+ button.icon-btn {
+      background-color: var(--very-dark-grayish-blue);
+      border: none;
+      border-radius: 50%;
+      height: 34px;
+      width: 34px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    
+    }
+  button.icon-btn svg {
+       height: 16px;
+       width: 16px;
+    }
+@media (max-width: 768px) {
+  .main-container {
+    flex-direction: column;
+    width: 90vw;
+    height: auto;
+    transform: none;
+    position: static;
+    margin: 30px auto;
+    border-radius: 10px;
+  }
+
+  .firstImg {
+    width: 100%;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .right-div {
+    width: 100%;
+    padding: 24px;
+  }
+
+  .bottom-div {
+   
+    margin-top: 20px;
+  }
+
+  .avatar {
+    padding: 0;
+    height: auto;
+    width: auto;
+    gap: 10px;
+  }
+
+
+}
+
+
+
+
+
+   
+    
+   
